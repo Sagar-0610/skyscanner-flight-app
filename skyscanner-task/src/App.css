@@ -1,0 +1,25 @@
+@import '~bpk-stylesheets/base';
+
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+
+  &__header {
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  &__main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;  
+  }
+}
+
+Calendar ko center karne ke liye extra styling
+#calendar {
+  margin: 0 auto;
+}
